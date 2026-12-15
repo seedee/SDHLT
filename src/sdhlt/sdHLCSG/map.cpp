@@ -932,7 +932,7 @@ bool            ParseMapEntity()
 	{
 		// Let the map tell which version of the compiler it comes from, to help tracing compiler bugs.
 		char versionstring [128];
-		sprintf (versionstring, "ZHLT " ZHLT_VERSIONSTRING " " HACK_VERSIONSTRING " (%s)", __DATE__);
+        sprintf (versionstring, "SDHLT " SDHLT_VERSIONSTRING " (%s)", __DATE__);
 		SetKeyValue (mapent, "compiler", versionstring);
 	}
     
