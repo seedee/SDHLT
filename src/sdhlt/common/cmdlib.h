@@ -5,21 +5,10 @@
 #pragma once
 #endif
 
-//#define MODIFICATIONS_STRING "Submit detailed bug reports to (zoner@gearboxsoftware.com)\n"
-//#define MODIFICATIONS_STRING "Submit detailed bug reports to (merlinis@bigpond.net.au)\n"
-//#define MODIFICATIONS_STRING "Submit detailed bug reports to (amckern@yahoo.com)\n"
-//#define MODIFICATIONS_STRING "Submit detailed bug reports to (vluzacn@163.com)\n" //--vluzacn
 #define MODIFICATIONS_STRING "Submit detailed bug reports to (github.com/seedee/SDHLT/issues)\n"
 
-#ifdef _DEBUG
-#define ZHLT_VERSIONSTRING "v3.4 dbg"
-#else
-#define ZHLT_VERSIONSTRING "v3.4"
-#endif
-
-#define HACK_VERSIONSTRING "VL34" //--vluzacn
-
-#define SDHLT_VERSIONSTRING "v1.3.1"
+#define SDHLT_VERSION "v1.3.1"
+#define SDHLT_VERSIONSTRING SDHLT_VERSION "-" PLATFORM_VERSIONSTRING
 
 #if !defined (SDHLCSG) && !defined (SDHLBSP) && !defined (SDHLVIS) && !defined (SDHLRAD) && !defined (SDRIPENT) //seedee
 #error "You must define one of these in the settings of each project: SDHLCSG, SDHLBSP, SDHLVIS, SDHLRAD, SDRIPENT. The most likely cause is that you didn't load the project from the .sln file."
